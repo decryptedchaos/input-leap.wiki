@@ -1,4 +1,4 @@
-#Why this fork exists..  You decide.
+## Why this fork exists..  You decide.
 
 It's a fair point, I've used everything since Synergy first came out, Barrier dropped the ball kinda, and while this project seems to be improving on the progress from barrier this one issue is glaring..
 
