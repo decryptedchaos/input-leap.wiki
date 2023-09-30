@@ -94,3 +94,12 @@ Maintainer
 >I'm locking this. Windows builds are now publishing, but I need to fix macOS builds. There are also RPMs being built.
 
 >At the end of the day, abuse won't be tolerated. Remember that when speaking to a fellow human being.
+
+
+--- 
+
+So,  here is this fork,  and it's backed up in other places as well,   you will find a binary in the github release section,  feel free to use it its based on one of the latest builds from their Azure build server..    
+
+If there is enough demand for it, to justify navigating the atrocity that is Azure to get it  i may consider posting new binary's on a monthly or quarterly basis.. 
+
+But for now there is a binary here on this fork than anyone is free to download and use..  there will likely be minimal support from the main project on it as if there was much in the first place.. but at least it's there. 
