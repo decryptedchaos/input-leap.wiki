@@ -24,9 +24,10 @@ Azure-wise, that will soon be removed, and we'll be using GH Actions. But I'm wa
 A release will come when it's ready. If you want to step up and help with PRs, and remaining bugs (some have been added to the v3 milestone), then, please, do so.
 
 >I - @shymega - am trying my best to keep this project afloat. But I'm finding myself feeling burnt out, and I just want to reiterate the following: open-source is a privilege, not a right.
-
+```
 This comment was marked as disruptive content.
 Hide comment
+```
 [decryptedchaos](https://github.com/decryptedchaos) 7 hours ago 
 However, telling us how we should manage the project, when we do this voluntarily, doesn't motivate me, at least.
 
@@ -38,7 +39,7 @@ So dismissing our concern as you have with that little display, tells me everyth
 
 Azure sticks out like a sore thumb on GitHub, its reasonable to question its reason for being used, and I don't think it is to much of a stretch to speculate that MS offers incentives to use it.
 
-I - @shymega - am trying my best to keep this project afloat. But I'm finding myself feeling burnt out
+>I - @shymega - am trying my best to keep this project afloat. But I'm finding myself feeling burnt out
 
 It's not that your time isn't appreciated, it's that you forget what the actual point is, its to be used, by people, many of which are probably having trouble even finding/installing it much less using it.. You say you want to keep it afloat, well then I would say belittling the users you have that were willing to take the time to point out a area that needs improvements is a poor way to do that
 
@@ -78,10 +79,13 @@ Finance the development of the thing that concerns you.
 Berating them for not having the same priorities as you, however, is not an option.
 
 >I stopped reading pretty early, so if you do have something constructive to say, please say it again in a more concise, polite form, and I'd love to hear it, It sounds like this project is important to you. Please show that by helping out.
-
+```
 This comment was marked as disruptive content.
 Show comment
 
+>Disagreeing is disruptive,  that's interesting,  by this logic, you can label anyone disruptive and silence them..  well not on my watch.. 
+
+```
 shymega
 [Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152441)
 Maintainer
