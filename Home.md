@@ -28,9 +28,10 @@ A release will come when it's ready. If you want to step up and help with PRs, a
 This comment was marked as disruptive content.
 Hide comment
 
-Disagreeing is disruptive,  that's interesting,  by this logic, you can label anyone disruptive and silence them..  well not on my watch.. 
-
 ```
+>Disagreeing is disruptive,  that's interesting,  by this logic, you can label anyone disruptive and silence them..  well not on my watch.. 
+
+
 [decryptedchaos](https://github.com/decryptedchaos) 7 hours ago 
 However, telling us how we should manage the project, when we do this voluntarily, doesn't motivate me, at least.
 
