@@ -64,7 +64,7 @@ so what if we either don't have the time or skill to fix every single bug in the
 
 @[abienz](https://github.com/abienz)
 abienz
-[Source(https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152353)
+[Source(https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152353)]
 >I think you need to take a break @decryptedchaos
 
 @ksandom
