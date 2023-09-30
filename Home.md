@@ -16,12 +16,12 @@ shymega
 [Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7138720)
 Maintainer
 >We are volunteers. We don't get paid for this, and the route we're taking is our decision. There are remaining issues that need to be solved for a major release, so PRs that resolve this issue are welcome.
->
->However, telling us how we should manage the project, when we do this voluntarily, doesn't motivate me, at least.
->
->Azure-wise, that will soon be removed, and we'll be using GH Actions. But I'm waiting for that PR to be approved and merged. I can't speed this along. >Also, I'd just like to say that the idea of Microsoft giving us an incentive to use Azure Pipelines is ludicrous. Please, think twice before speculating >wild things like this.
 
-A release will come when it's ready. If you want to step up and help with PRs, and remaining bugs (some have been added to the v3 milestone), then, please, do so.
+>However, telling us how we should manage the project, when we do this voluntarily, doesn't motivate me, at least.
+
+>Azure-wise, that will soon be removed, and we'll be using GH Actions. But I'm waiting for that PR to be approved and merged. I can't speed this along. Also, I'd just like to say that the idea of Microsoft giving us an incentive to use Azure Pipelines is ludicrous. Please, think twice before speculating >wild things like this.
+
+>A release will come when it's ready. If you want to step up and help with PRs, and remaining bugs (some have been added to the v3 milestone), then, please, do so.
 
 >I - @shymega - am trying my best to keep this project afloat. But I'm finding myself feeling burnt out, and I just want to reiterate the following: open-source is a privilege, not a right.
 ```
