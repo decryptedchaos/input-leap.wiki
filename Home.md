@@ -1,5 +1,9 @@
 # Why this fork exists..  You decide.
 
+# The OG comment  
+
+*in reply to someone making almost the same point.* 
+
 It's a fair point, I've used everything since Synergy first came out, Barrier dropped the ball kinda, and while this project seems to be improving on the progress from barrier this one issue is glaring..
 
 I Apologize if this sounds like a rant This project, forked in 2021, and its a small project and a small team, so that gives it a lot of leeway in understanding that things take time.. However, release are incredibly hard to locate, it took me until today to find them in Azure, this is highly highy cumbersome to the end users, azure isn't integrated well with github and going to the actions page does not link to the artifact, it lists it, but clicking it does NOTHING..
