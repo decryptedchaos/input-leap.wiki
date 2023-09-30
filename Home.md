@@ -115,7 +115,7 @@ Any kind of argument against why a single binary hasn't been published to github
 
 You act like its hard to do, I published a binary on my fork in 30 seconds.. and you want me to believe that the 35 of you couldn't take 30 second to publish a binary to github? really??
 
-That right there is justification for my attitude, you want to gaslight us into believing that it would take you so much time to upload a 9MB file.. you know it wouldn't and yet you persist with this rhetoric.. its radicicolous as far as I'm concerned, and I will not stand by and abide the insult to my intelligence
+That right there is justification for my attitude, you want to gaslight us into believing that it would take you so much time to upload a 9MB file.. you know it wouldn't and yet you persist with this rhetoric.. its ridiculous as far as I'm concerned, and I will not stand by and abide the insult to my intelligence
 
 And that's the last thing I'm going to say, because I'm going to bed.
 
