@@ -43,7 +43,7 @@ Hide comment
 
 ### My response in-rude
 
-[decryptedchaos](https://github.com/decryptedchaos) 7 hours ago 
+[decryptedchaos](https://github.com/decryptedchaos)
 However, telling us how we should manage the project, when we do this voluntarily, doesn't motivate me, at least.
 
 That tired argument that we always get from developers like you Oh we're volunteers omg pity us, it gets old real fast when its used as a means to belittle very legitimate criticism, Now I gave you the leeway in my original post, I acknowledged that open source projects do take time, but you, using this as an excuse after 3 years is abysmal at best.. there is in fact zero reason for at least one release not to exist on GitHub I don't care if there wasn't a single bug fix in it.. there's no reason for it not to exist.. You've had three years to do it, I don't even want to hear the word "time"
@@ -82,7 +82,6 @@ abienz
 
 @ksandom
 ksandom
-6 hours ago
 So dismissing our concern as you have with that little display, tells me everything I need to know about why this project is the way it is, for nearly three years, clearly you're a pedantic ass,
 
 >Exactly where did @shymega do that?
