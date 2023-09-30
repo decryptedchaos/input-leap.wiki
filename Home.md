@@ -8,12 +8,12 @@ So yeah, I assume there is a reason for using Azure, I suspect MS has given some
 
 @[TheAkashicTraveller](https://github.com/TheAkashicTraveller)
 TheAkashicTraveller
-[2 days ago](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7132823)
+[Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7132823)
 I agree but so far as the average user is concerned this doesn't even exist. There still isn't a single release when they should have made one week 1 even if it was just barrier without even all the name references changed. Nevermind years later. This perfectionism of having a major release as the first one is a really bad decisions imo.
 
 @[shymega](https://github.com/shymega)
 shymega
-[2 days ago](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7138720)
+[Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7138720)
 Maintainer
 We are volunteers. We don't get paid for this, and the route we're taking is our decision. There are remaining issues that need to be solved for a major release, so PRs that resolve this issue are welcome.
 
@@ -59,7 +59,7 @@ so what if we either don't have the time or skill to fix every single bug in the
 
 @[abienz](https://github.com/abienz)
 abienz
-[6 hours ago](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152353)
+[Source(https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152353)
 I think you need to take a break @decryptedchaos
 
 @ksandom
@@ -85,7 +85,7 @@ This comment was marked as disruptive content.
 Show comment
 
 shymega
-[6 hours ago](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152441)
+[Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152441)
 Maintainer
 I'm locking this. Windows builds are now publishing, but I need to fix macOS builds. There are also RPMs being built.
 
