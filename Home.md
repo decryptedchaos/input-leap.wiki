@@ -100,6 +100,25 @@ This comment was marked as disruptive content.
 Show comment
 
 ```
+
+>It sounds like this project is important to you. Please show that by helping out.
+
+As I have already said, I am helping out, just because its "Not up to you're standards" doesn't make it any less so... see we can both play that game..
+
+The argument all of you are make is stupid plain and simple.. we haven't released a single binary on github were every single user expect to find them in 3 years because "uh bugs exist.." that has to be the dumbest logic I've heard in a while..
+
+Look there is zero defense to not having a binary available on github from the first day of the fork plain and simple..
+
+Taking the stance of "Uhhh well finance our project bro if you want a binary" is unacceptable.. period
+
+Any kind of argument against why a single binary hasn't been published to github in three years is a pointless argument there is zero justification for it..
+
+You act like its hard to do, I published a binary on my fork in 30 seconds.. and you want me to believe that the 35 of you couldn't take 30 second to publish a binary to github? really??
+
+That right there is justification for my attitude, you want to gaslight us into believing that it would take you so much time to upload a 9MB file.. you know it wouldn't and yet you persist with this rhetoric.. its radicicolous as far as I'm concerned, and I will not stand by and abide the insult to my intelligence
+
+And that's the last thing I'm going to say, because I'm going to bed.
+
 shymega
 [Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152441)
 Maintainer
