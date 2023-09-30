@@ -1,6 +1,6 @@
 # Why this fork exists..  You decide.
 
-# The OG comment  
+### The OG comment  
 
 *in reply to someone making almost the same point.* 
 
@@ -18,6 +18,8 @@ So yeah, I assume there is a reason for using Azure, I suspect MS has given some
 TheAkashicTraveller
 [Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7132823)
 >I agree but so far as the average user is concerned this doesn't even exist. There still isn't a single release when they should have made one week 1 even if it was just barrier without even all the name references changed. Nevermind years later. This perfectionism of having a major release as the first one is a really bad decisions imo.
+
+### The Rudeness
 
 @[shymega](https://github.com/shymega)
 shymega
@@ -39,6 +41,7 @@ Hide comment
 ```
 >Disagreeing is disruptive,  that's interesting,  by this logic, you can label anyone disruptive and silence them..  well not on my watch.. 
 
+### My response in-rude
 
 [decryptedchaos](https://github.com/decryptedchaos) 7 hours ago 
 However, telling us how we should manage the project, when we do this voluntarily, doesn't motivate me, at least.
@@ -69,6 +72,8 @@ What brought this attitude to you was your own, I was perfectly polite in my ori
 
 I hope things improve here, the idea behind the project is a good one, bus this attitude in open source is very much hurting open source.. you can't tell the contributions that you don't want to hear from them because they aren't contributing what you want them to contribute..
 so what if we either don't have the time or skill to fix every single bug in the code base before you say its good enough to release a binary, we're still contributing by advice.. and your treatment of that advice has left me with a bad taste... Indeed...
+
+### Tow the line
 
 @[abienz](https://github.com/abienz)
 abienz
