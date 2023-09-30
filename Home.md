@@ -113,6 +113,8 @@ Maintainer
 
 So,  here is this fork,  and it's backed up in other places as well,   you will find a binary in the github release section,  feel free to use it its based on one of the latest builds from their Azure build server..    
 
+It would seem that some people believe that silencing someone and wining a debate are the same thing,  regardless i have just as much rights and methods of speaking as do they..  If your argument has merit, you let discovery run its course not lock a thread and hide the comments 35 minutes after it was posted and the 4 out of 35 active developers (probably) jump to your side to defend you because it got its feeweeings hurt 
+
 If there is enough demand for it, to justify navigating the atrocity that is Azure to get it  i may consider posting new binary's on a monthly or quarterly basis.. 
 
 But for now there is a binary here on this fork than anyone is free to download and use..  there will likely be minimal support from the main project on it as if there was much in the first place.. but at least it's there. 
