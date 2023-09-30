@@ -9,13 +9,13 @@ So yeah, I assume there is a reason for using Azure, I suspect MS has given some
 @[TheAkashicTraveller](https://github.com/TheAkashicTraveller)
 TheAkashicTraveller
 [Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7132823)
-I agree but so far as the average user is concerned this doesn't even exist. There still isn't a single release when they should have made one week 1 even if it was just barrier without even all the name references changed. Nevermind years later. This perfectionism of having a major release as the first one is a really bad decisions imo.
+>I agree but so far as the average user is concerned this doesn't even exist. There still isn't a single release when they should have made one week 1 even if it was just barrier without even all the name references changed. Nevermind years later. This perfectionism of having a major release as the first one is a really bad decisions imo.
 
 @[shymega](https://github.com/shymega)
 shymega
 [Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7138720)
 Maintainer
-We are volunteers. We don't get paid for this, and the route we're taking is our decision. There are remaining issues that need to be solved for a major release, so PRs that resolve this issue are welcome.
+>We are volunteers. We don't get paid for this, and the route we're taking is our decision. There are remaining issues that need to be solved for a major release, so PRs that resolve this issue are welcome.
 
 However, telling us how we should manage the project, when we do this voluntarily, doesn't motivate me, at least.
 
@@ -23,7 +23,7 @@ Azure-wise, that will soon be removed, and we'll be using GH Actions. But I'm wa
 
 A release will come when it's ready. If you want to step up and help with PRs, and remaining bugs (some have been added to the v3 milestone), then, please, do so.
 
-I - @shymega - am trying my best to keep this project afloat. But I'm finding myself feeling burnt out, and I just want to reiterate the following: open-source is a privilege, not a right.
+>I - @shymega - am trying my best to keep this project afloat. But I'm finding myself feeling burnt out, and I just want to reiterate the following: open-source is a privilege, not a right.
 
 This comment was marked as disruptive content.
 Hide comment
@@ -60,26 +60,24 @@ so what if we either don't have the time or skill to fix every single bug in the
 @[abienz](https://github.com/abienz)
 abienz
 [Source(https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152353)
-I think you need to take a break @decryptedchaos
+>I think you need to take a break @decryptedchaos
 
 @ksandom
 ksandom
 6 hours ago
 So dismissing our concern as you have with that little display, tells me everything I need to know about why this project is the way it is, for nearly three years, clearly you're a pedantic ass,
 
-Exactly where did @shymega do that?
+>Exactly where did @shymega do that?
 
-Here's the thing. You do not, and should not, have visibility into how much time open source developers are able to put into any of their projects. You do not, and should not, have visibility into competing aspects of their life. So if something isn't up to your standards, you have exactly 3 ways you can help:
+>Here's the thing. You do not, and should not, have visibility into how much time open source developers are able to put into any of their projects. You do not, and should not, have visibility into competing aspects of their life. So if something isn't up to your standards, you have exactly 3 ways you can help:
 
-Raise a Pull Request that solves the problem.
+>Raise a Pull Request that solves the problem.
 Create an issue that outlines what needs to be fixed. Include solutions as well a the problem. It will then be prioritised against the other tasks and acted on, or not, according to where it sits with the competing priorities.
 [You don't have to agree with those priorities, and you can give your opinion. But you do have to accept them.]
 Finance the development of the thing that concerns you.
 Berating them for not having the same priorities as you, however, is not an option.
 
-I stopped reading pretty early, so if you do have something constructive to say, please say it again in a more concise, polite form, and I'd love to hear it.
-
-It sounds like this project is important to you. Please show that by helping out.
+>I stopped reading pretty early, so if you do have something constructive to say, please say it again in a more concise, polite form, and I'd love to hear it, It sounds like this project is important to you. Please show that by helping out.
 
 This comment was marked as disruptive content.
 Show comment
@@ -87,6 +85,6 @@ Show comment
 shymega
 [Source](https://github.com/input-leap/input-leap/discussions/1696#discussioncomment-7152441)
 Maintainer
-I'm locking this. Windows builds are now publishing, but I need to fix macOS builds. There are also RPMs being built.
+>I'm locking this. Windows builds are now publishing, but I need to fix macOS builds. There are also RPMs being built.
 
-At the end of the day, abuse won't be tolerated. Remember that when speaking to a fellow human being.
+>At the end of the day, abuse won't be tolerated. Remember that when speaking to a fellow human being.
