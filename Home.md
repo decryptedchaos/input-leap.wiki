@@ -64,7 +64,7 @@ I have hereby forked this project in three different locations, because maybe it
 
 https://github.com/decryptedchaos/input-leap/releases
 
-and I just want to reiterate the following: open-source is a privilege, not a right.
+>and I just want to reiterate the following: open-source is a privilege, not a right.
 
 Are you crazy? that is in fact the definition of "Open Source" it was created out of the "Belief" that users should have the "RIGHT" to free open software. and not be beholden to large corporations. It certainly wasn't a belief in a classist privilege system.. that idea in of it self goes so against the very spirit of open source in the first place..
 
