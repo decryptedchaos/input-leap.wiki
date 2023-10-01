@@ -39,7 +39,7 @@ This comment was marked as disruptive content.
 Hide comment
 
 ```
-*Huh, Disagreeing is disruptive,  that's interesting,  by this logic, you can label anyone disruptive and silence them..  well not on my watch.. 
+*Huh, Disagreeing is disruptive,  that's interesting,  by this logic, you can label anyone disruptive and silence them..  well not on my watch.. *
 
 ### My response in-rude
 
